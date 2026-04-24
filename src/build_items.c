@@ -20,7 +20,7 @@ static int find_items(global_t *global, size_t *size, item_t *tab, size_t i)
 
 static void is_in_items(global_t *global, size_t *size, size_t i, item_t *tab)
 {
-    int index = find(tab, ()size, global->string[i]);
+    int index = find(tab, *size, global->string[i]);
 
     if (index == ERROR) {
         tab[*size].c = global->string[i];
