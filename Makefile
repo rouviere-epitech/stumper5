@@ -18,8 +18,8 @@ SRC 	= 	src/main.c \
 		src/check_data.c \
 		src/free_global.c \
 		src/init_global.c \
-		src/build_items.c
-
+		src/build_items.c \
+		src/sort.c
 OBJ = 	$(SRC:.c=.o)
 
 all:	$(NAME)
