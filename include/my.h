@@ -11,12 +11,13 @@
     #define ERROR 84
     #define PRINTF_ERROR 0
 
-typedef struct_item_s {
+typedef struct item_s {
     char c;
     int count;
     int seen_order;
 } item_t;
 
 void swap(item_t *a, item_t *b);
+int parse_data(char *argv[]);
 
 #endif

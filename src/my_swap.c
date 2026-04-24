@@ -9,7 +9,8 @@
 
 void swap(item_t *a, item_t *b)
 {
-    item_t temp = *a;
+    item_t tmp = *a;
+
     *a = *b;
     *b = tmp;
 }
