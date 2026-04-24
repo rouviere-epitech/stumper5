@@ -36,7 +36,7 @@ typedef struct global_s {
 void swap(item_t *a, item_t *b);
 int parse_data(char *argv[], global_t *params);
 int is_in(char *str, char c);
-int find(item_t *tab, int size, char c);
+int find(item_t *tab, size_t size, char c);
 int check_data(global_t *params);
 void free_global(global_t *params);
 global_t *init_global(void);

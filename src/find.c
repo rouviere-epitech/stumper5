@@ -5,12 +5,11 @@
 ** Find
 */
 
-#include <stddef.h>
 #include "my.h"
 
-int find(item_t *tab, int size, char c)
+int find(item_t *tab, size_t size, char c)
 {
-    for (size_t i = 0; i < (size_t)size; ++i)
+    for (size_t i = 0; i < size; ++i)
         if (tab[i].c == c)
             return i;
     return ERROR;
