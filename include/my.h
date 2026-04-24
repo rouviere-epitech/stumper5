@@ -19,5 +19,5 @@ typedef struct item_s {
 
 void swap(item_t *a, item_t *b);
 int parse_data(char *argv[]);
-
+int is_in(char *str, char c);
 #endif

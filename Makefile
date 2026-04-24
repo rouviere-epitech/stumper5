@@ -11,8 +11,9 @@ CC	=	epiclang
 CFLAGS = -W -Wall -Wextra -Iinclude
 
 SRC 	= 	src/main.c \
-					src/parse_data.c \
-					src/my_swap.c
+		src/parse_data.c \
+		src/my_swap.c	\
+		src/is_in.c
 
 OBJ = 	$(SRC:.c=.o)
 
