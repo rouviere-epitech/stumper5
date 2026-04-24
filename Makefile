@@ -15,7 +15,8 @@ SRC 	= 	src/main.c \
 		src/my_swap.c	\
 		src/is_in.c	\
 		src/find.c\
-		src/check_data.c
+		src/check_data.c \
+		src/free_global.c
 
 OBJ = 	$(SRC:.c=.o)
 

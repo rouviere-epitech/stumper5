@@ -12,6 +12,7 @@
     #define PRINTF_ERROR 0
     #define R_FLAG "-r"
     #define T_FLAG "-t"
+    #include <stdbool.h>
 
 typedef struct item_s {
     char c;
@@ -22,8 +23,8 @@ typedef struct item_s {
 typedef struct global_s {
     char *search;
     char *string;
-    int r_mode;
-    int t_mode;
+    bool r_mode;
+    bool t_mode;
 } global_t;
 
 void swap(item_t *a, item_t *b);
@@ -31,4 +32,5 @@ int parse_data(char *argv[], global_t *params);
 int is_in(char *str, char c);
 int find(item_t *tab, int size, char c);
 int check_data(global_t *params);
+void free_global(global_t *params);
 #endif

@@ -16,12 +16,12 @@ int parse_data(char *argv[], global_t *params)
     if (!params)
         return ERROR;
     for (int i = 1; argv[i]; i++) {
-        if (strcmp(argv[i], "-r") == SUCCESS) {
-            params->r_mode = 1;
+        if (strcmp(argv[i], R_FLAG) == SUCCESS) {
+            params->r_mode = true;
             continue;
         }
-        if (strcmp(argv[i], "-t") == SUCCESS) {
-            params->t_mode = 1;
+        if (strcmp(argv[i], T_FLAG) == SUCCESS) {
+            params->t_mode = true;
             continue;
         }
         params->string = strdup(argv[i]);

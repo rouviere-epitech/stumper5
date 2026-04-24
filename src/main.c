@@ -17,11 +17,14 @@ int main(int argc, char **argv)
     params = malloc(sizeof(global_t));
     if (!params)
         return ERROR;
-    params->r_mode = 0;
-    params->t_mode = 0;
+    params->r_mode = false;
+    params->t_mode = false;
     params->search = NULL;
     params->string = NULL;
-    if (parse_data(argv, params) != 0)
+    if (parse_data(argv, params) != 0) {
+        free_global(params);
         return ERROR;
+    }
+    free_global(params);
     return SUCCESS;
 }
