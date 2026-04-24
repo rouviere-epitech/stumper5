@@ -36,29 +36,30 @@ static int print_data(item_t *tab, size_t start, size_t end, size_t j)
     return SUCCESS;
 }
 
-static int print_group(int *i, item_t *tab, size_t size)
+static int print_group(int i, item_t *tab, size_t size)
 {
     size_t j = 0;
 
-    while (j < size && tab[j].count == tab[*i].count)
+    while (j < size && tab[j].count == tab[i].count)
         j++;
-    if (print_data(tab, *i, j - 1, j) != SUCCESS)
+    if (print_data(tab, i, j - 1, j) != SUCCESS)
         return ERROR;
-    *i = j;
-    return SUCCESS;
+    i = j;
+    return i;
 }
 
 int print_result(item_t *tab, int size, bool r_mode)
 {
-    int *i = 0;
+    int i = 0;
 
     if (r_mode == false) {
         if (print_no_group(tab, size) != SUCCESS)
             return ERROR;
         return SUCCESS;
     }
-    while (*i < size) {
-        if (print_group(i, tab, size) != SUCCESS)
+    while (i < size) {
+        i = print_group(i, tab, size);
+        if (i == ERROR)
             return ERROR;
     }
     return SUCCESS;
