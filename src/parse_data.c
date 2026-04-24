@@ -11,25 +11,22 @@
 #include <string.h>
 #include <stdio.h>
 
-int parse_data(char *argv[])
+int parse_data(char *argv[], global_t *params)
 {
-    int r_mode = 0;
-    int t_mode = 0;
-    char *string = NULL;
-    char *search = NULL;
-
+    if (!params)
+        return ERROR;
     for (int i = 1; argv[i]; i++) {
         if (strcmp(argv[i], "-r") == 0) {
-            r_mode = 1;
+            params->r_mode = 1;
             continue;
         }
         if (strcmp(argv[i], "-t") == 0) {
-            t_mode = 1;
+            params->t_mode = 1;
             continue;
         }
-        string = strdup(argv[i]);
+        params->string = strdup(argv[i]);
         if (argv[i + 1])
-            search = strdup(argv[i + 1]);
+            params->search = strdup(argv[i + 1]);
         break;
     }
     return SUCCESS;

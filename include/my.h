@@ -25,6 +25,6 @@ typedef struct global_s {
 } global_t;
 
 void swap(item_t *a, item_t *b);
-int parse_data(char *argv[]);
+int parse_data(char *argv[], global_t *params);
 int is_in(char *str, char c);
 #endif

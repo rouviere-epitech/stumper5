@@ -6,12 +6,22 @@
 */
 
 #include "my.h"
+#include <stdlib.h>
 
 int main(int argc, char **argv)
 {
+    global_t *params = NULL;
+
     if (argc > 5 || argc < 2)
         return ERROR;
-    if (parse_data(argv) != 0)
+    params = malloc(sizeof(global_t));
+    if (!params)
+        return ERROR;
+    params->r_mode = 0;
+    params->t_mode = 0;
+    params->search = NULL;
+    params->string = NULL;
+    if (parse_data(argv, params) != 0)
         return ERROR;
     return SUCCESS;
 }
