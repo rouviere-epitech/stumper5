@@ -12,7 +12,7 @@ int main(int argc, char **argv)
 {
     global_t *params = NULL;
 
-    if (argc > 5 || argc < 2)
+    if (argc > MAX_ARGS || argc < MIN_ARGS)
         return ERROR;
     params = init_global();
     if (!params)

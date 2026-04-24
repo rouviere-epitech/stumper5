@@ -12,6 +12,8 @@
     #define PRINTF_ERROR 0
     #define R_FLAG "-r"
     #define T_FLAG "-t"
+    #define MAX_ARGS 5
+    #define MIN_ARGS 2
     #include <stdbool.h>
 
 typedef struct item_s {
