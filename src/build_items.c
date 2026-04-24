@@ -8,10 +8,10 @@
 #include <stddef.h>
 #include "my.h"
 
-static int find_items(global_t *global, size_t size, item_t *tab)
+static int find_items(global_t *global, size_t size, item_t *tab, size_t i)
 {
     if (find(tab, size, global->search[i]) == ERROR) {
-        tab[size].c = global.search[i];
+        tab[size].c = global->search[i];
         tab[size].count = 0;
         tab[size].seen_order = size;
         ++size;
@@ -21,16 +21,15 @@ static int find_items(global_t *global, size_t size, item_t *tab)
 
 static void is_in_items(global_t *global, size_t size, size_t i, item_t *tab)
 {
-    int index = find(tab, size, global->str[i]);
+    int index = find(tab, size, global->string[i]);
 
     if (index == ERROR) {
-        tab[size].c = global->str[i];
+        tab[size].c = global->string[i];
         tab[size].count = 1;
         tab[size].seen_order = size;
         ++size;
     } else
         ++tab[index].count;
-                     
 }
 
 int build_items(global_t *global, item_t *tab)
@@ -39,13 +38,12 @@ int build_items(global_t *global, item_t *tab)
 
     if (global->search) {
         for (size_t i = 0; global->search[i]; ++i) {
-            find_items(global, size, tab);
+            find_items(global, size, tab, i);
         }
     }
-    for (size_t j = 0; global->str && global->str[i]; ++i) {
-        if (!global->search || is_in(global->search, global->str[i])) {
-                is_in_items(global, size, i, tab);
-            }
+    for (size_t i = 0; global->string && global->string[i]; ++i) {
+        if (!global->search || is_in(global->search, global->string[i]))
+            is_in_items(global, size, i, tab);
     }
-    return size;        
+    return size;
 }

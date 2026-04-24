@@ -9,7 +9,11 @@
 
 int check_data(global_t *params)
 {
+    int size = 0;
+    item_t tab[256];
+
     if (!params->string)
         return ERROR;
+    size = build_items(params, tab);
     return SUCCESS;
 }
