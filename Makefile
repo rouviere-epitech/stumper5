@@ -13,7 +13,8 @@ CFLAGS = -W -Wall -Wextra -Iinclude -g3
 SRC 	= 	src/main.c \
 		src/parse_data.c \
 		src/my_swap.c	\
-		src/is_in.c
+		src/is_in.c	\
+		src/find.c
 
 OBJ = 	$(SRC:.c=.o)
 
