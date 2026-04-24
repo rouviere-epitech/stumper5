@@ -15,6 +15,7 @@
     #define MAX_ARGS 5
     #define MIN_ARGS 2
     #include <stdbool.h>
+    #include <stddef.h>
 
 typedef struct item_s {
     char c;
@@ -37,4 +38,5 @@ int check_data(global_t *params);
 void free_global(global_t *params);
 global_t *init_global(void);
 int build_items(global_t *global, item_t *tab);
+void sort(item_t *tab, size_t size);
 #endif
