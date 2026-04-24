@@ -33,4 +33,5 @@ int is_in(char *str, char c);
 int find(item_t *tab, int size, char c);
 int check_data(global_t *params);
 void free_global(global_t *params);
+global_t *init_global(void);
 #endif
