@@ -36,4 +36,5 @@ int find(item_t *tab, int size, char c);
 int check_data(global_t *params);
 void free_global(global_t *params);
 global_t *init_global(void);
+int build_items(global_t *global, item_t *tab);
 #endif
