@@ -1,0 +1,20 @@
+/*
+** EPITECH PROJECT, 2026
+** Duo stumper 5
+** File description:
+** Header file of text count
+*/
+
+#ifndef MY
+    #define MY
+    #define SUCCESS 0
+    #define ERROR 84
+    #define PRINTF_ERROR 0
+
+typedef struct_item_s {
+    char c;
+    int count;
+    int seen_order;
+} item_t;
+
+#endif
