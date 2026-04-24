@@ -16,11 +16,11 @@ int parse_data(char *argv[], global_t *params)
     if (!params)
         return ERROR;
     for (int i = 1; argv[i]; i++) {
-        if (strcmp(argv[i], "-r") == 0) {
+        if (strcmp(argv[i], "-r") == SUCCESS) {
             params->r_mode = 1;
             continue;
         }
-        if (strcmp(argv[i], "-t") == 0) {
+        if (strcmp(argv[i], "-t") == SUCCESS) {
             params->t_mode = 1;
             continue;
         }
@@ -29,5 +29,7 @@ int parse_data(char *argv[], global_t *params)
             params->search = strdup(argv[i + 1]);
         break;
     }
+    if (check_data(params) != SUCCESS)
+        return ERROR;
     return SUCCESS;
 }

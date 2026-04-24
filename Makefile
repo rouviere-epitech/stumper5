@@ -14,7 +14,8 @@ SRC 	= 	src/main.c \
 		src/parse_data.c \
 		src/my_swap.c	\
 		src/is_in.c	\
-		src/find.c
+		src/find.c\
+		src/check_data.c
 
 OBJ = 	$(SRC:.c=.o)
 
