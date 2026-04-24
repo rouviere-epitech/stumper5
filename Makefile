@@ -8,7 +8,7 @@
 NAME = text_count
 
 CC	=	epiclang
-CFLAGS = -W -Wall -Wextra -Iinclude
+CFLAGS = -W -Wall -Wextra -Iinclude -g3
 
 SRC 	= 	src/main.c \
 		src/parse_data.c \

@@ -9,7 +9,7 @@
 
 int main(int argc, char **argv)
 {
-    if (argc > 4 || argc < 1)
+    if (argc > 5 || argc < 2)
         return ERROR;
     if (parse_data(argv) != 0)
         return ERROR;
