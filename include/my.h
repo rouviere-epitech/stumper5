@@ -17,6 +17,13 @@ typedef struct item_s {
     int seen_order;
 } item_t;
 
+typedef struct global_s {
+    char *search;
+    char *string;
+    int r_mode;
+    int t_mode;
+} global_t;
+
 void swap(item_t *a, item_t *b);
 int parse_data(char *argv[]);
 int is_in(char *str, char c);
