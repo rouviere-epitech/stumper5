@@ -17,4 +17,6 @@ typedef struct_item_s {
     int seen_order;
 } item_t;
 
+void swap(item_t *a, item_t *b);
+
 #endif
