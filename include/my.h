@@ -10,6 +10,8 @@
     #define SUCCESS 0
     #define ERROR 84
     #define PRINTF_ERROR 0
+    #define R_FLAG "-r"
+    #define T_FLAG "-t"
 
 typedef struct item_s {
     char c;
