@@ -14,6 +14,9 @@
     #define T_FLAG "-t"
     #define MAX_ARGS 5
     #define MIN_ARGS 2
+    #define NEWLINE '\n'
+    #define COMA ','
+    #define SEPARATOR ":"
     #include <stdbool.h>
     #include <stddef.h>
 
