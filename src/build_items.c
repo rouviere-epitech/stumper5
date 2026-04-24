@@ -5,7 +5,6 @@
 ** Build item function
 */
 
-#include <stddef.h>
 #include "my.h"
 
 static int find_items(global_t *global, size_t size, item_t *tab, size_t i)
